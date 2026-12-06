@@ -1,1 +1,49 @@
-{"initialized": false, "plaza_seen": {}}
+{
+  "initialized": true,
+  "plaza_seen": {
+    "14745": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 C24, Geldrop · Studio · €1,275.00 p/m · 30 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17347": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 B8, Geldrop · Studio · €1,195.00 p/m · 24 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17351": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 B16, Geldrop · Studio · €1,275.00 p/m · 30 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17357": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 F6, Geldrop · Studio · €1,195.00 p/m · 24 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17358": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 F19, Geldrop · Studio · €1,275.00 p/m · 30 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17363": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 E1, Geldrop · Studio · €1,195.00 p/m · 24 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17412": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 D6, Geldrop · Studio · €1,195.00 p/m · 24 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17419": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 E11, Geldrop · Studio · €1,195.00 p/m · 24 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17422": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 D2, Geldrop · Studio · €1,195.00 p/m · 24 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17424": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 E4, Geldrop · Studio · €1,195.00 p/m · 24 m² · son başvuru: 2027-11-23 19:00"
+    },
+    "17780": {
+      "first_seen": "2026-12-06T20:52",
+      "text": "Bogardeind 219 E21, Geldrop · Studio · €1,275.00 p/m · 30 m² · son başvuru: 2027-11-30 19:00"
+    }
+  }
+}
