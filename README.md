@@ -1,6 +1,6 @@
-# Magis Noord-Brabant ilan botu
+# Plaza Noord-Brabant ilan botu
 
-https://magisrealestate.com/for-rent sayfasında **Noord-Brabant** (Eindhoven, Tilburg, 's-Hertogenbosch …) için yeni ilan çıkınca telefona bildirim gönderir.
+https://plaza.newnewnew.space sitesinde (sitenin herkese açık ilan listesi üzerinden) **Noord-Brabant** (Eindhoven, Tilburg, 's-Hertogenbosch …) için yeni ilan çıkınca telefona bildirim gönderir.
 
 ## 1) Bildirim kanalı: ntfy (en kolayı, hesap gerekmez)
 
@@ -32,7 +32,7 @@ python magis_bot.py --loop 300    # 5 dakikada bir kontrol (terminal açık kald
 
 ## Notlar
 
-- Site ilanları iş günlerinde yayınlıyor; bot her yeni ilanı Brabant şehri içeriyorsa bildirir. Şehir listesi `magis_bot.py` içindeki `BRABANT_CITIES`.
-- Bugün (5 Aralık 2026) sitede hiç ilan yoktu, bu yüzden ilan kartının HTML'i görülemedi. Bot bunun için iki yol kullanıyor: (a) ilan linklerini ve kartlarını genel olarak ayrıştırır, (b) ayrıştıramazsa "N available residences" sayısı arttığında yine bildirim gönderir. İlk ilanlar çıktığında bir bildirim gelip gelmediğine bak.
+- Bot, bölgesi "Nederland - Noord-Brabant" olan ilanları takip eder. Başka bölge için `REGION_KEYWORD` ortam değişkenini değiştir (ör. `Utrecht`).
+- İlk çalıştırmada mevcut ilanların özeti tek bildirimle gelir; sonrasında sadece yeni ilanlar bildirilir.
 - Sayfa yapısı değişirse bot bir kez "sayfa okunamadı" uyarısı gönderir.
 - Siteyi çok sık sorgulamamak için aralığı 5 dakikanın altına indirme.
